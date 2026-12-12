@@ -5,4 +5,24 @@ export class Customer {
         this.dateOfBirth = dateOfBirth;
         this.account = account;
     }
+
+    getName() {
+        return this.name;
+    }
+
+    setAddress(address) {
+        this.address = address;
+    }
+
+    getAddress() {
+        return this.address;
+    }
+
+    getDateOfBirth() {
+        return this.dateOfBirth;
+    }
+
+    getAccount() {
+        return this.account;
+    }
 }
