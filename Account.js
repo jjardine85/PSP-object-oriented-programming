@@ -6,6 +6,11 @@ export class Account {
         this.balance = balance;
     }
 
+    /**
+     * Deposits a specified amount into the account.
+     * @param {*} value - the value of the transaction
+     * @returns 
+     */
     deposit(value) {
         const transaction = new Transaction(value, 'credit')
         this.balance += transaction.getValue()
