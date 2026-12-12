@@ -1,15 +1,19 @@
+# Introduction
+The classes in this repo (Account.js, Transaction.js & Customer.js) are written in JavaScript. The documentation below is designed to be used by a developer wishing to run these classes locally but anyone who has the below tools should be able to run the commands.
+
 # Setup 
 
 These classes are written in JavaScript and NodeJs is required to run these in your terminal. Tools suggested are noted below:
+
 Windows:
 Powershell/Windows Terminal/Git Bash
 NodeJs
 
-Linux/MacOS
+Linux/MacOS:
 Terminal
 NodeJs
 
-Altering these files can be done with a text editor of your choice, such as Windows notepad. Enhanced capability is available from dedicated editors such as Atom, notepad++ or VS Code. 
+Altering these files can be done with a text editor of your choice, such as Windows notepad. Enhanced capability is available from dedicated editors such as Atom, notepad++ or Visual Studio Code. GitHub also offers an option to use Visual Studio Code in the browser: https://github.com/github/dev
 
 ## Running tests
 

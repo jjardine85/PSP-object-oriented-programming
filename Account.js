@@ -1,6 +1,6 @@
 import Transaction from './Transaction.js';
 
-export default class Account {
+export class Account {
     constructor(type, balance) {
         this.type = type;
         this.balance = balance;
@@ -11,6 +11,11 @@ export default class Account {
         this.balance += transaction.getValue()
     }
 
+    /**
+     * Withdraws a specified amount from the account if sufficient funds are available.
+     * @param {*} value - the value of the transaction
+     * @returns 
+     */
     withdraw(value) {
         const transaction = new Transaction(value, 'debit')
         if (this.balance >= transaction.getValue()) {
